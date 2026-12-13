@@ -1,0 +1,4 @@
+# Custom Connectors — Pattern & Catalogue
+> Explain-only catalogue of a custom-connector pattern for AI agents: connector.yaml (metadata, hosts, auth scheme), CONNECTOR.md (operating manual), and bin/ helper CLIs. Credentials are entered via a secure flow and injected at call time; they never appear in code, config, or chat. Contains a generic template only — no live configurations or account details.
+Author: Suraj Singh (github.com/surajvs2710-stack)
+Docs: README.md, docs/ARCHITECTURE.md, docs/ADDING_A_CONNECTOR.md, templates/example-connector/

@@ -1,0 +1,12 @@
+.env
+*.env
+.env.*
+*secret*
+*token*
+*credential*
+*.pem
+*.key
+__pycache__/
+*.pyc
+logs/
+state/

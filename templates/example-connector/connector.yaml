@@ -1,0 +1,8 @@
+# Generic template — replace every placeholder. Never put a credential here.
+id: "custom.example"
+title: "Example"
+description: "Use Example through its registered API."
+hosts: ["api.example.com"]
+auth: api_key bearer_header
+require_auth: true
+include_in_prompt: true
